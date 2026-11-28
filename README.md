@@ -1,3 +1,57 @@
+<div align="center">
+
+<!-- 🔄 DYNAMIC HEADER - Updates every 6 hours with live stats & time-based greeting -->
+<a href="https://github.com/m7mdraafat">
+  <img width="100%" src="https://raw.githubusercontent.com/m7mdraafat/m7mdraafat/master/dynamic-svg/header.svg?v=1795895376" alt="Dynamic Header"/>
+</a>
+
+<br>
+
+<!-- DARK PROFILE BADGES -->
+<img src="https://komarev.com/ghpvc/?username=m7mdraafat&style=for-the-badge&color=1a1a2e&labelColor=000000"/>
+<a href="https://github.com/m7mdraafat?tab=followers"><img src="https://img.shields.io/github/followers/m7mdraafat?style=for-the-badge&color=16213e&labelColor=1a1a2e&logo=github"/></a>
+<a href="https://github.com/m7mdraafat?tab=repositories"><img src="https://img.shields.io/github/stars/m7mdraafat?style=for-the-badge&color=1a1a2e&labelColor=16213e&logo=github"/></a>
+
+</div>
+
+<!-- 🐍 CONTRIBUTION SNAKE - Eating commits like a pro -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m7mdraafat/m7mdraafat/output/snake-ocean.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/m7mdraafat/m7mdraafat/output/snake-ocean.svg" />
+  <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/m7mdraafat/m7mdraafat/output/snake-ocean.svg" width="100%" />
+</picture>
+
+<!-- DARK DIVIDER LINE -->
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/dark.png" width="100%">
+
+## <img src="https://user-images.githubusercontent.com/74038190/216122028-c05b52fb-983e-4ee8-8811-6f30cd9ea5d5.png" width="35" /> &nbsp;Achievements & Metrics
+
+<div align="center">
+
+<!-- PROFILE SUMMARY CARDS - Multiple cards for comprehensive stats -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=m7mdraafat&theme=github_dark" width="100%"/>
+
+<br>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=m7mdraafat&theme=github_dark" width="32%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=m7mdraafat&theme=github_dark" width="32%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=m7mdraafat&theme=github_dark" width="32%"/>
+
+<br><br>
+
+<!-- METRICS FROM WORKFLOW -->
+<a href="https://github.com/m7mdraafat">
+  <img src="https://raw.githubusercontent.com/m7mdraafat/m7mdraafat/master/metrics/github-metrics.svg" alt="Detailed Metrics"/>
+</a>
+
+</div>
+
+<!-- DARK DIVIDER LINE -->
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/dark.png" width="100%">
+
+## <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="35"> &nbsp;Tech Stack
+
+<div align="center">
 
 <!-- ANIMATED TECH ICONS -->
 <table>
@@ -60,3 +114,68 @@
 
 <!-- DARK DIVIDER LINE -->
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/dark.png" width="100%">
+
+## <img src="https://user-images.githubusercontent.com/74038190/216120974-24a76b31-7f39-41f1-a38f-b3c1377cc612.png" width="35" /> &nbsp;3D Contributions
+
+<div align="center">
+
+<!-- 3D CONTRIBUTION CALENDAR -->
+<a href="https://github.com/m7mdraafat">
+  <img src="https://raw.githubusercontent.com/m7mdraafat/m7mdraafat/master/profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D Contributions"/>
+</a>
+
+<br>
+
+<!-- 3D SKYLINE BUTTONS - DARK -->
+<a href="https://skyline.github.com/m7mdraafat/2025">
+  <img src="https://img.shields.io/badge/🏙️_3D_Skyline_2025-0d1117?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://skyline.github.com/m7mdraafat/2024">
+  <img src="https://img.shields.io/badge/🏙️_3D_Skyline_2024-1a1a2e?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://skyline.github.com/m7mdraafat/2023">
+  <img src="https://img.shields.io/badge/🏙️_3D_Skyline_2023-16213e?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+<!-- DARK DIVIDER LINE -->
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/dark.png" width="100%">
+
+## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="35" /> &nbsp;Problem Solving
+
+<div align="center">
+
+<a href="https://leetcode.com/u/mo_raafat/">
+  <img height="320" src="https://leetcard.jacoblin.cool/mo_raafat?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats"/>
+</a>
+
+</div>
+
+<!-- DARK DIVIDER LINE -->
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/dark.png" width="100%">
+
+## <img src="https://user-images.githubusercontent.com/74038190/235294019-40007353-6219-4ec5-b661-b3c35136dd0b.gif" width="35"> &nbsp;Connect With Me
+
+<div align="center">
+
+<!-- DARK SOCIAL BUTTONS -->
+<a href="https://linkedin.com/in/mohamed-raafat-701290252"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/></a>
+<a href="mailto:m7mdraafat2003@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335"/></a>
+<a href="https://github.com/m7mdraafat"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://wa.me/201503755070"><img src="https://img.shields.io/badge/WhatsApp-0d1117?style=for-the-badge&logo=whatsapp&logoColor=25D366"/></a>
+<a href="https://leetcode.com/u/mo_raafat/"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA116"/></a>
+
+<br>
+
+<a href="https://drive.google.com/file/d/11H9zUuqhxE4o3uRx2HzO31IM9aPRFmQH/view"><img src="https://img.shields.io/badge/📄_Resume-1a1a2e?style=for-the-badge"/></a>
+
+<br><br>
+
+<!-- STATUS BADGE -->
+<img src="https://img.shields.io/badge/⚡_Status-Open%20to%20Work-58a6ff?style=for-the-badge&labelColor=0d1117"/>
+
+</div>
+
+<!-- ⚫ DARK FOOTER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a2e,100:16213e&height=150&section=footer"/>
